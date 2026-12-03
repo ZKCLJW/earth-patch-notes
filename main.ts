@@ -6,6 +6,9 @@
 // humans nerfed for selling the map they stand on, dream gravity fixed,
 // dogs buffed everywhere. The middle item is the tell: everyone has flown
 // in a dream and hit the ground wrong, so the fix reads as long overdue.
+// The voice does the work here: each clause is short enough to scan like a
+// changelog line, and the order matters — nerf first (the sting), bug fix
+// second (the knowing nod), buff last (the applause line nobody disputes).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

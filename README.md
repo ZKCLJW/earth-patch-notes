@@ -7,7 +7,7 @@ program that writes one line to `/output/entry.txt`.
 
 > v2.0: Humans have been nerfed — they can no longer sell the map they are standing on; gravity in dreams fixed; dogs buffed across all regions.
 
-Three patch notes in one line, in the real grammar of patch notes: a balance change with teeth (selling the map you stand on), a beloved bug fixed (dream gravity), and the crowd-pleaser buff nobody argues with (dogs).
+Three patch notes in one line, in the real grammar of patch notes: a balance change with teeth (selling the map you stand on), a beloved bug fixed (dream gravity), and the crowd-pleaser buff nobody argues with (dogs). The semicolons are doing changelog work — each clause lands like its own bullet in a real release post, compressed into a single line so the whole "update" reads in one breath.
 
 ## Run it
 
